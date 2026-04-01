@@ -1,0 +1,14 @@
+.venv/
+Temp/
+inputs/
+unified-chat-frontend/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+.cursor/
+terminals/
+agent-transcripts/
+*.log

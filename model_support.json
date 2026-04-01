@@ -1,0 +1,39 @@
+{
+    "providers": [
+        {
+            "name": "Azure",
+            "models": [
+                {
+                    "name": "gpt-4o",
+                    "support": "full"
+                },
+                {
+                    "name": "gpt-4.1",
+                    "support": "full"
+                }
+            ]
+        },
+        {
+            "name": "OpenRouter",
+            "models": [
+                {
+                    "name": "mistralai/mistral-large",
+                    "support": "full"
+                }
+            ]
+        },
+        {
+            "name": "Local LLM",
+            "models": [
+                {
+                    "name": "llama3.2",
+                    "support": "full"
+                },
+                {
+                    "name": "qwen2.5",
+                    "support": "full"
+                }
+            ]
+        }
+    ]
+}
